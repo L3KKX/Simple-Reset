@@ -1,3 +1,5 @@
+-- Simple Reset GUI | Made by @L3KKX
+
 local UIS=game:GetService("UserInputService");local PS=game:GetService("Players");local LP=PS.LocalPlayer;local brand="Made by @L3KKX"
 local gui=Instance.new("ScreenGui",game:GetService("CoreGui"));gui.Name="SimpleResetGUI"
 local function corner(o,r)local c=Instance.new("UICorner",o)c.CornerRadius=UDim.new(0,r)end
